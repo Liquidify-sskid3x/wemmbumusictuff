@@ -1,0 +1,22 @@
+{
+  "wemmbu_music": {
+    "sounds": [
+      { "name": "modid:wemmbu", "stream": true }
+    ]
+  },
+  "wemmbu_music_1": {
+    "sounds": [
+      { "name": "modid:wemmbu1", "stream": true }
+    ]
+  },
+  "wemmbu_music_2": {
+    "sounds": [
+      { "name": "modid:wemmbu2", "stream": true }
+    ]
+  },
+  "wemmbu_music_3": {
+    "sounds": [
+      { "name": "modid:wemmbu3", "stream": true }
+    ]
+  }
+}
