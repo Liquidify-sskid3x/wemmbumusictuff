@@ -1,22 +1,10 @@
 {
-  "wemmbu_music": {
-    "sounds": [
-      { "name": "modid:wemmbu", "stream": true }
-    ]
-  },
-  "wemmbu_music_1": {
-    "sounds": [
-      { "name": "modid:wemmbu1", "stream": true }
-    ]
-  },
-  "wemmbu_music_2": {
-    "sounds": [
-      { "name": "modid:wemmbu2", "stream": true }
-    ]
-  },
-  "wemmbu_music_3": {
-    "sounds": [
-      { "name": "modid:wemmbu3", "stream": true }
-    ]
-  }
+  "wemmbu1": { "sounds": ["modid:wemmbu1"] },
+  "wemmbu2": { "sounds": ["modid:wemmbu2"] },
+  "wemmbu3": { "sounds": ["modid:wemmbu3"] },
+  "wemmbu4": { "sounds": ["modid:wemmbu4"] },
+  "wemmbu5": { "sounds": ["modid:wemmbu5"] },
+  "wemmbu6": { "sounds": ["modid:wemmbu6"] },
+  "wemmbu7": { "sounds": ["modid:wemmbu7"] },
+  "wemmbu8": { "sounds": ["modid:wemmbu8"] }
 }
